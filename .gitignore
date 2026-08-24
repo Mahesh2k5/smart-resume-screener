@@ -1,0 +1,30 @@
+### Root .gitignore — keep sensitive and build artifacts out of GitHub
+
+# Node / frontend
+node_modules/
+dist/
+dist-ssr/
+out/
+.next/
+
+# Environment / Secrets
+.env
+.env.*
+
+# IDEs / editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Python/venv
+venv/
+__pycache__/
+.pytest_cache/
+
+# Build output
+build/
+coverage/
+
+### End
